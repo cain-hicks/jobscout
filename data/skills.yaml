@@ -1,0 +1,31 @@
+core:
+- C#
+- .NET 6
+- ASP.NET Core
+- Azure Functions
+- Azure App Service
+- Azure SQL / SQL Server
+- Microservices
+- REST APIs
+- Message queues
+- Unit testing / xUnit
+- CI/CD Azure DevOps
+nice_to_have:
+- AWS (map to Azure parity)
+- Docker/Kubernetes
+- Dapper/EF Core
+- Redis
+- Event sourcing
+- Mentoring/leadership
+aliases:
+C#:
+- CSharp
+- C Sharp
+Azure Functions:
+- Serverless Azure
+Microservices:
+- services architecture
+- distributed services
+parity:
+AWS:
+- Azure
